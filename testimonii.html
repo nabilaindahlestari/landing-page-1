@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashsoft - Pricelist Program</title>
+
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f3f4f6;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    section {
+      max-width: 1300px;
+      margin: 60px auto;
+      padding: 0 40px;
+    }
+
+    /* Subjudul */
+    .subtitle {
+      color: #673499;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    /* Judul utama */
+    h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 40px;
+    }
+
+    h2 span {
+      color: #673499;
+    }
+
+    /* Grid layout */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 25px;
+    }
+
+    /* Kartu paket */
+    .card {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 12px;
+      padding: 25px 30px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Label REGULER */
+    .badge {
+      display: inline-block;
+      background: #f3f4f6;
+      color: #444;
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    /* Judul dalam kartu */
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .card-title span.basic {
+      color: #f6b100;
+    }
+
+    .card-title span.advanced {
+      color: #673499;
+    }
+
+    .card-subtitle {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    /* Harga */
+    .price {
+      font-size: 22px;
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    .price del {
+      font-size: 14px;
+      color: #888;
+      margin-right: 5px;
+    }
+
+    /* Tombol */
+    .btn {
+      display: inline-block;
+      background-color: #673499;
+      color: #fff;
+      padding: 10px 22px;
+      font-weight: 600;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-bottom: 20px;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #52277e;
+    }
+
+    /* Daftar isi */
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul li {
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: #444;
+    }
+
+    ul li::before {
+      content: "📘 ";
+    }
+  </style>
+</head>
+
+<body>
+  <section id="pricelist">
+    <p class="subtitle">## Pricelist</p>
+    <h2>Pilih <span>Program</span> yang cocok untukmu.</h2>
+
+    <div class="grid">
+
+      <!-- 1 -->
+      <div class="card">
+        <span class="badge">Reguler</span>
+        <div class="card-title">Private Coding - <span class="basic">Basic</span></div>
+        <div class="card-subtitle">Cocok untuk yang mau belajar</div>
+        <div class="price">Rp 120.000 / pertemuan</div>
+        <a href="#" class="btn">Pilih Paket</a>
+        <ul>
+          <li>1x Pertemuan</li>
+          <li>Durasi belajar 120 menit</li>
+          <li>Pertemuan <b>Online</b></li>
+          <li>Bahasa Pemrograman (PHP, Java Dasar, Python Dasar, dll)</li>
+          <li>Di bimbing mentor one-on-one</li>
+        </ul>
+      </div>
+
+      <!-- 2 -->
+      <div class="card">
+        <span class="badge">Reguler</span>
+        <div class="card-title">Private Coding - <span class="basic">Basic</span></div>
+        <div class="card-subtitle">Cocok untuk yang mau belajar</div>
+        <div class="price">Rp 140.000 / pertemuan</div>
+        <a href="#" class="btn">Pilih Paket</a>
+        <ul>
+          <li>1x Pertemuan</li>
+          <li>Durasi belajar 120 menit</li>
+          <li>Pertemuan <b>Offline</b></li>
+          <li>Bahasa Pemrograman (PHP, Java Dasar, Python Dasar, dll)</li>
+          <li>Di bimbing mentor one-on-one</li>
+        </ul>
+      </div>
+
+      <!-- 3 -->
+      <div class="card">
+        <span class="badge">Reguler</span>
+        <div class="card-title">Private Coding - <span class="advanced">Advanced</span></div>
+        <div class="card-subtitle">Cocok untuk yang mau belajar</div>
+        <div class="price">Rp 150.000 / pertemuan</div>
+        <a href="#" class="btn">Pilih Paket</a>
+        <ul>
+          <li>1x Pertemuan</li>
+          <li>Durasi belajar 120 menit</li>
+          <li>Pertemuan <b>Online</b></li>
+          <li>Bahasa Pemrograman (Android, Flutter, Data Mining, dll)</li>
+          <li>Di bimbing mentor one-on-one</li>
+        </ul>
+      </div>
+
+      <!-- 4 -->
+      <div class="card">
+        <span class="badge">Reguler</span>
+        <div class="card-title">Private Coding - <span class="advanced">Advanced</span></div>
+        <div class="card-subtitle">Cocok untuk yang mau belajar</div>
+        <div class="price">Rp 170.000 / pertemuan</div>
+        <a href="#" class="btn">Pilih Paket</a>
+        <ul>
+          <li>1x Pertemuan</li>
+          <li>Durasi belajar 120 menit</li>
+          <li>Pertemuan <b>Offline</b></li>
+          <li>Bahasa Pemrograman (Android, Flutter, Data Mining, dll)</li>
+          <li>Di bimbing mentor one-on-one</li>
+        </ul>
+      </div>
+
+      <!-- 5 -->
+      <div class="card">
+        <span class="badge">Reguler</span>
+        <div class="card-title">Live Coding - <span class="basic">Basic</span></div>
+        <div class="card-subtitle">Cocok untuk yang mau instan</div>
+        <div class="price">Rp 200.000 / pertemuan</div>
+        <a href="#" class="btn">Pilih Paket</a>
+        <ul>
+          <li>1x Pertemuan</li>
+          <li>Durasi belajar 120 menit</li>
+          <li>Pertemuan <b>Online</b></li>
+          <li>Bahasa Pemrograman (PHP, Java Dasar, Python Dasar, dll)</li>
+          <li>Di bimbing mentor one-on-one</li>
+        </ul>
+      </div>
+
+      <!-- 6 -->
+      <div class="card">
+        <span class="badge">Reguler</span>
+        <div class="card-title">Live Coding - <span class="basic">Basic</span></div>
+        <div class="card-subtitle">Cocok untuk yang mau instan</div>
+        <div class="price">Rp 220.000 / pertemuan</div>
+        <a href="#" class="btn">Pilih Paket</a>
+        <ul>
+          <li>1x Pertemuan</li>
+          <li>Durasi belajar 120 menit</li>
+          <li>Pertemuan <b>Offline</b></li>
+          <li>Bahasa Pemrograman (PHP, Java Dasar, Python Dasar, dll)</li>
+          <li>Di bimbing mentor one-on-one</li>
+        </ul>
+      </div>
+
+      <!-- 7 -->
+      <div class="card">
+        <span class="badge">Reguler</span>
+        <div class="card-title">Live Coding - <span class="advanced">Advanced</span></div>
+        <div class="card-subtitle">Cocok untuk yang mau instan</div>
+        <div class="price">Rp 300.000 / pertemuan</div>
+        <a href="#" class="btn">Pilih Paket</a>
+        <ul>
+          <li>1x Pertemuan</li>
+          <li>Durasi belajar 120 menit</li>
+          <li>Pertemuan <b>Online</b></li>
+          <li>Bahasa Pemrograman (Android, Flutter, Data Mining, dll)</li>
+          <li>Di bimbing mentor one-on-one</li>
+        </ul>
+      </div>
+
+      <!-- 8 -->
+      <div class="card">
+        <span class="badge">Reguler</span>
+        <div class="card-title">Live Coding - <span class="advanced">Advanced</span></div>
+        <div class="card-subtitle">Cocok untuk yang mau instan</div>
+        <div class="price">Rp 320.000 / pertemuan</div>
+        <a href="#" class="btn">Pilih Paket</a>
+        <ul>
+          <li>1x Pertemuan</li>
+          <li>Durasi belajar 120 menit</li>
+          <li>Pertemuan <b>Offline</b></li>
+          <li>Bahasa Pemrograman (Android, Flutter, Data Mining, dll)</li>
+          <li>Di bimbing mentor one-on-one</li>
+        </ul>
+      </div>
+
+      <!-- 9 -->
+      <div class="card">
+        <span class="badge">Reguler</span>
+        <div class="card-title">Private Coding - <span class="basic">Basic</span></div>
+        <div class="card-subtitle">Cocok untuk yang mau belajar</div>
+        <div class="price"><del>Rp 1.440.000</del> Rp 1.296.000 / bln</div>
+        <a href="#" class="btn">Pilih Paket</a>
+        <ul>
+          <li>12x Pertemuan</li>
+          <li>Durasi belajar 120 menit</li>
+          <li>Pertemuan <b>Online</b></li>
+          <li>Bahasa Pemrograman (Android, Flutter, Data Mining, dll)</li>
+          <li>Di bimbing mentor one-on-one</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+</body>
+
+</html>
